@@ -1,0 +1,9 @@
+node_modules/
+dist/
+output/
+*.tsbuildinfo
+*.png
+.playwright-mcp/
+.mcp.json
+vendor/tree-sitter-dart/build/
+vendor/tree-sitter-dart/node_modules/
